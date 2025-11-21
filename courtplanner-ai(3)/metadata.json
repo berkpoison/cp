@@ -1,0 +1,5 @@
+{
+  "name": "CourtPlanner AI",
+  "description": "Interactive planner for tennis and padel courts with custom buildings, powered by Gemini for architectural advice.",
+  "requestFramePermissions": []
+}
